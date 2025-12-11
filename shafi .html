@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rahmani Digital Service</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Nastaliq Urdu", Arial, sans-serif;
+      background: #f2f4f8;
+    }
+    header {
+      background: #0057b8;
+      padding: 18px;
+      text-align: center;
+      color: #fff;
+    }
+    .brand {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .phone {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    /* Search Box */
+    .search-box {
+      margin: 15px auto;
+      max-width: 500px;
+      display: flex;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    .search-box input {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      font-size: 15px;
+      outline: none;
+    }
+    .search-box button {
+      background: #0057b8;
+      color: white;
+      padding: 12px 16px;
+      border: none;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .grid {
+      margin: 20px;
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .card {
+      background: #fff;
+      padding: 14px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      text-align: right;
+    }
+    .card h3 {
+      margin: 0;
+      color: #0057b8;
+      font-size: 17px;
+    }
+    .card a {
+      display: block;
+      margin-top: 8px;
+      padding: 10px;
+      text-align: center;
+      background: #0057b8;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+
+  <script>
+    function googleSearch() {
+      let q = document.getElementById("gsearch").value;
+      if(q.trim() !== "") {
+        window.open("https://www.google.com/search?q=" + encodeURIComponent(q), "_blank");
+      }
+    }
+  </script>
+
+</head>
+<body>
+
+<header>
+  <div class="brand">Rahmani Digital Service</div>
+  <div class="phone">📞 8797066819</div>
+</header>
+
+<!-- Google Search -->
+<div class="search-box">
+  <input id="gsearch" type="text" placeholder="Google پر سرچ کریں...">
+  <button onclick="googleSearch()">Search</button>
+</div>
+
+<!-- Links Grid -->
+<div class="grid">
+
+  <div class="card">
+    <h3>Aadhaar Update</h3>
+    <a href="https://myaadhaar.uidai.gov.in/" target="_blank">Open</a>
+  </div>
+
+  <div class="card">
+    <h3>PAN Card</h3>
+    <a href="https://www.onlineservices.nsdl.com/paam/requestAndDownload.html" target="_blank">Open</a>
+  </div>
+
+  <div class="card">
+    <h3>Scholarship NSP</h3>
+    <a href="https://scholarships.gov.in/" target="_blank">Open</a>
+  </div>
+
+  <div class="card">
+    <h3>Railway Ticket</h3>
+    <a href="https://www.irctc.co.in/" target="_blank">Open</a>
+  </div>
+
+  <div class="card">
+    <h3>Passport</h3>
+    <a href="https://www.passportindia.gov.in/" target="_blank">Open</a>
+  </div>
+
+  <div class="card">
+    <h3>PM Kisan</h3>
+    <a href="https://pmkisan.gov.in/" target="_blank">Open</a>
+  </div>
+
+  <div class="card">
+    <h3>Ayushman</h3>
+    <a href="https://beneficiary.nha.gov.in/" target="_blank">Open</a>
+  </div>
+
+  <div class="card">
+    <h3>e-Shram</h3>
+    <a href="https://register.eshram.gov.in/" target="_blank">Open</a>
+  </div>
+
+  <div class="card">
+    <h3>DigiLocker</h3>
+    <a href="https://www.digilocker.gov.in/" target="_blank">Open</a>
+  </div>
+
+</div>
+
+<footer>
+  © Rahmani Digital Service | ساری سرکاری خدمات ایک جگہ
+</footer>
+
+</body>
+</html>
